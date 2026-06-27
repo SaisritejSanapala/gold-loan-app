@@ -1,0 +1,7 @@
+Flask
+docxtpl
+python-docx
+python-dateutil
+num2words
+lxml
+gunicorn

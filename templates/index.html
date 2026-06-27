@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gold Loan Document Generator</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Gold Loan Document Generator</h1>
+
+        <form action="/generate" method="POST">
+
+        <h2>Loan Details</h2>
+
+        <div class="form-group">
+            <label>Gold Loan Account Number</label>
+            <input type="text" name="gold_loan_acc_no" required>
+        </div>
+
+        <div class="form-group">
+            <label>Date</label>
+            <input type="date" name="date" required>
+        </div>
+
+        <div class="form-group">
+            <label>SB Number</label>
+            <input type="text" name="sb_no" required>
+        </div>
+
+        <div class="form-group">
+            <label>Customer ID (CIF)</label>
+            <input type="number" name="cif" required>
+        </div>
+
+        <div class="form-group">
+            <label>Branch Name</label>
+            <input type="text" name="branch_name" required>
+        </div>
+
+        <div class="form-group">
+            <label>Loan Amount</label>
+            <input type="number" step="0.01" name="loan_amount" required>
+        </div>
+
+
+        <h2>Applicant Details</h2>
+
+        <div class="form-group">
+            <label>Applicant Name</label>
+            <input type="text" name="applicant_name" required>
+        </div>
+
+        <div class="form-group">
+            <label>Father / Husband Name</label>
+            <input type="text" name="applicant_father_or_husband_name" required>
+        </div>
+
+        <div class="form-group">
+            <label>Applicant Age</label>
+            <input type="number" name="applicant_age" required>
+        </div>
+
+        <div class="form-group">
+            <label>Profession</label>
+            <input type="text" name="applicant_profession">
+        </div>
+
+        <div class="form-group">
+            <label>Applicant Address</label>
+            <textarea name="applicant_address" rows="3"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Applicant Mobile Number</label>
+            <input type="tel" name="applicant_mobile">
+        </div>
+
+        <div class="form-group">
+            <label>Relative Mobile Number</label>
+            <input type="tel" name="applicant_relative_no">
+        </div>
+
+        <div class="form-group">
+            <label>Alternate Mobile Number</label>
+            <input type="tel" name="applicant_alternate_mobile">
+        </div>
+
+
+        <h2>Nominee Details</h2>
+
+        <div class="form-group">
+            <label>Nominee Name</label>
+            <input type="text" name="nominee_name">
+        </div>
+
+        <div class="form-group">
+            <label>Nominee Father / Husband Name</label>
+            <input type="text" name="nominee_father_or_husband_name">
+        </div>
+
+        <div class="form-group">
+            <label>Nominee Age</label>
+            <input type="number" name="nominee_age">
+        </div>
+
+        <div class="form-group">
+            <label>Nominee Relation</label>
+            <input type="text" name="nominee_relation">
+        </div>
+
+        <div class="form-group">
+            <label>Nominee Address</label>
+            <textarea name="nominee_address" rows="3"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Nominee Mobile Number</label>
+            <input type="tel" name="nominee_mobile">
+        </div>
+
+
+        <h2>Collateral Details</h2>
+
+        <div class="form-group">
+            <label>Number of Items</label>
+            <input type="number" name="items_count" required>
+        </div>
+
+        <div class="form-group">
+            <label>Gross Weight (gms)</label>
+            <input type="number" step="0.001" name="gross_weight" required>
+        </div>
+
+        <div class="form-group">
+            <label>Net Weight (gms)</label>
+            <input type="number" step="0.001" name="net_weight" required>
+        </div>
+
+        <div class="form-group">
+            <label>Item Remarks / Damages</label>
+            <input type="text" name="item_remarks">
+        </div>
+
+        <div class="form-group">
+            <label>Collateral Value</label>
+            <input type="number" step="0.01" name="collateral_value" required>
+        </div>
+
+
+        <h2>Loan Assessment</h2>
+
+        <div class="form-group">
+            <label>Total Loans</label>
+            <input type="number" step="0.01" name="total_loans" required>
+        </div>
+
+        <div class="form-group">
+            <label>Total Gold Loans</label>
+            <input type="number" step="0.01" name="total_gold_loans" required>
+        </div>
+
+        <div class="form-group">
+            <label>Existing Exposure</label>
+            <input type="number" step="0.01" name="existing_exposure" required>
+        </div>
+
+        <div class="form-group">
+            <label>Existing Average LTV (%)</label>
+            <input type="number" step="0.01" name="avg_ltv" required>
+        </div>
+
+        <div class="form-group">
+            <label>PGLR</label>
+            <input type="number" step="0.01" name="pglr" required>
+        </div>
+
+
+        <div class="form-group">
+            <label>Loan Tenure</label>
+            <select name="loan_term" required>
+                <option value="">Select Loan Tenure</option>
+                <option value="6">6 Months</option>
+                <option value="12">12 Months</option>
+            </select>
+        </div>
+
+        <button type="submit">
+            Generate Documents
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
